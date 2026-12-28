@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/orbit.gif" alt="LagrangeQ — Systems, APIs, Open source" width="100%" />
+  <img src="assets/typewriter-intro.svg" alt="LagrangeQ — terminal introduction" width="100%" />
 </p>
 
 <p align="center">
@@ -33,3 +33,5 @@ I enjoy turning real-world problems into engineering decisions that can be under
 | [#9060](https://github.com/Wei-Shaw/sub2api/pull/9060) | Preserve Gemini streaming usage metadata | [v0.2.26](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.26) |
 
 <sub>Selected upstream contribution snapshot · 2026-12-28 · GitHub public records. The contributor API count is commit-based, not a PR count. Release inclusion was checked against the upstream repository.</sub>
+
+<sub>Header adapted from [Typewriter Intro](https://github.com/beydemirfurkan/awesome-github-profile/blob/main/templates/02-animated/typewriter-intro/README.md).</sub>
