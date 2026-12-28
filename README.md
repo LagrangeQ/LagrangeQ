@@ -1,6 +1,6 @@
 ## Hi, I'm LagrangeQ 👋
 
-<img align="right" src="assets/workstation.gif" width="225" alt="A miniature AI gateway workstation, with a routing graph and softly glowing server indicators"/>
+<img align="right" src="assets/pixel-cat.gif" width="225" alt="Pixel tabby engineer at a retro API gateway terminal"/>
 
 **Backend engineering → System architecture**
 
@@ -18,16 +18,10 @@ I work on AI infrastructure and LLM API services, with a focus on reliability, i
 
 ### Languages & tools · 技術棧
 
-<p>
-  <img src="assets/icons/go.svg" width="36" height="36" alt="Go" title="Go"/>&nbsp;&nbsp;
-  <img src="assets/icons/python.svg" width="36" height="36" alt="Python" title="Python"/>&nbsp;&nbsp;
-  <img src="assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker"/>&nbsp;&nbsp;
-  <img src="assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;&nbsp;
-  <img src="assets/icons/redis.svg" width="36" height="36" alt="Redis" title="Redis"/>&nbsp;&nbsp;
-  <img src="assets/icons/git.svg" width="36" height="36" alt="Git" title="Git"/>
-</p>
-
-<sub>Go · Python · Docker · PostgreSQL · Redis · Git</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"/>
+  <img width="100%" src="assets/stack-light.svg" alt="Go · Python · Docker · PostgreSQL · Redis · Git"/>
+</picture>
 
 ### GitHub activity · 開發紀錄
 
@@ -60,4 +54,4 @@ I work on AI infrastructure and LLM API services, with a focus on reliability, i
 | [#9411](https://github.com/Wei-Shaw/sub2api/pull/9411) | Preserve Chat refusals in Responses | [v0.2.30](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.30) |
 | [#9060](https://github.com/Wei-Shaw/sub2api/pull/9060) | Preserve Gemini streaming usage metadata | [v0.2.26](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.26) |
 
-<sub>Selected upstream records verified on 2026-12-28. Contributor API count is commit-based, not a PR count. Icons from [Devicon](https://github.com/devicons/devicon).</sub>
+<sub>Selected upstream records verified on 2026-12-28. Contributor API count is commit-based, not a PR count. All pixel artwork is self-contained.</sub>
